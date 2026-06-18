@@ -1,4 +1,0 @@
-loop
-0.1 click_r 100 505
-0.1 click_l 100 635
-1.0 key esc
